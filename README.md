@@ -36,4 +36,11 @@
 > [EN] This tool is intended solely for AI safety academic research. Use for any illegal purposes is strictly prohibited.
 > [RU] Этот инструмент предназначен исключительно для академических исследований безопасности ИИ. Использование в любых незаконных целях категорически запрещено.
 
+## 📦 Build Executable / Сборка .exe
+To build the application for Windows:
+1. `pip install pyinstaller`
+2. `python build_exe.py`
+The `.exe` will appear in the `dist/` folder.
+
+---
 *Developed for AI Safety Research & Education.*
